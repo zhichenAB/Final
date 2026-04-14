@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-[#F5F5F7] text-[#1D1D1F] antialiased;
+  }
+}
+
+@layer components {
+  .apple-card {
+    @apply bg-white/80 backdrop-blur-xl border border-white/20 rounded-[24px] shadow-[0_8px_32px_rgba(0,0,0,0.04)] transition-all duration-300;
+  }
+  
+  .apple-button {
+    @apply px-6 py-3 rounded-full font-medium transition-all duration-200 active:scale-95;
+  }
+  
+  .apple-button-primary {
+    @apply bg-[#0071E3] text-white hover:bg-[#0077ED];
+  }
+  
+  .apple-button-secondary {
+    @apply bg-[#F5F5F7] text-[#1D1D1F] hover:bg-[#E8E8ED];
+  }
+
+  .glass-nav {
+    @apply sticky top-0 z-50 bg-white/70 backdrop-blur-md border-b border-[#D2D2D7]/30;
+  }
+}
